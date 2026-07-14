@@ -1,0 +1,38 @@
+{
+  "name": "claude-rewarm-guard",
+  "version": "0.1.0",
+  "description": "Warns before Claude Code silently rebuilds an expired prompt cache — and reports what idle-resume re-warms have already cost you",
+  "type": "module",
+  "bin": {
+    "claude-rewarm-guard": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "runtime",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test 'test/*.test.mjs'"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "hooks",
+    "prompt-cache",
+    "cost"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JarvusInnovations/claude-rewarm-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JarvusInnovations/claude-rewarm-guard/issues"
+  },
+  "homepage": "https://github.com/JarvusInnovations/claude-rewarm-guard#readme"
+}
